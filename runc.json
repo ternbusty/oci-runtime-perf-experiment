@@ -1,0 +1,559 @@
+{
+  "metadata": {
+    "timestamp": "2025-11-06T01:12:58+00:00",
+    "hostname": "master",
+    "kernel": "5.15.0-160-generic",
+    "iterations": 10,
+    "container_config": {
+      "memory_limit": 134217728,
+      "cpu_limit": 0.5,
+      "image": "docker.io/library/alpine:latest"
+    }
+  },
+  "serial_tests": {
+    "echo": [
+      {
+        "iteration": 1,
+        "wall_time": 30.114380897,
+        "real_time": 30.11,
+        "user_time": 0.02,
+        "sys_time": 0.06,
+        "max_rss_kb": 30092,
+        "minor_faults": 3082,
+        "major_faults": 0,
+        "voluntary_context_switches": 4525,
+        "involuntary_context_switches": 78
+      }
+,
+      {
+        "iteration": 2,
+        "wall_time": 5.432018471,
+        "real_time": 5.43,
+        "user_time": 0.01,
+        "sys_time": 0.01,
+        "max_rss_kb": 30360,
+        "minor_faults": 3011,
+        "major_faults": 0,
+        "voluntary_context_switches": 1209,
+        "involuntary_context_switches": 89
+      }
+,
+      {
+        "iteration": 3,
+        "wall_time": 5.109863869,
+        "real_time": 5.10,
+        "user_time": 0.01,
+        "sys_time": 0.01,
+        "max_rss_kb": 29704,
+        "minor_faults": 2970,
+        "major_faults": 0,
+        "voluntary_context_switches": 1157,
+        "involuntary_context_switches": 106
+      }
+,
+      {
+        "iteration": 4,
+        "wall_time": 4.245373932,
+        "real_time": 4.24,
+        "user_time": 0.01,
+        "sys_time": 0.01,
+        "max_rss_kb": 30468,
+        "minor_faults": 3027,
+        "major_faults": 0,
+        "voluntary_context_switches": 1204,
+        "involuntary_context_switches": 62
+      }
+,
+      {
+        "iteration": 5,
+        "wall_time": 3.657366246,
+        "real_time": 3.65,
+        "user_time": 0.01,
+        "sys_time": 0.00,
+        "max_rss_kb": 30208,
+        "minor_faults": 3026,
+        "major_faults": 0,
+        "voluntary_context_switches": 1235,
+        "involuntary_context_switches": 99
+      }
+,
+      {
+        "iteration": 6,
+        "wall_time": 2.650096181,
+        "real_time": 2.64,
+        "user_time": 0.01,
+        "sys_time": 0.00,
+        "max_rss_kb": 29976,
+        "minor_faults": 2983,
+        "major_faults": 0,
+        "voluntary_context_switches": 1225,
+        "involuntary_context_switches": 85
+      }
+,
+      {
+        "iteration": 7,
+        "wall_time": 2.649117369,
+        "real_time": 2.64,
+        "user_time": 0.01,
+        "sys_time": 0.00,
+        "max_rss_kb": 30080,
+        "minor_faults": 2981,
+        "major_faults": 0,
+        "voluntary_context_switches": 1199,
+        "involuntary_context_switches": 74
+      }
+,
+      {
+        "iteration": 8,
+        "wall_time": 2.729177952,
+        "real_time": 2.72,
+        "user_time": 0.00,
+        "sys_time": 0.01,
+        "max_rss_kb": 30224,
+        "minor_faults": 2950,
+        "major_faults": 0,
+        "voluntary_context_switches": 1128,
+        "involuntary_context_switches": 116
+      }
+,
+      {
+        "iteration": 9,
+        "wall_time": 34.341616007,
+        "real_time": 34.34,
+        "user_time": 0.01,
+        "sys_time": 0.07,
+        "max_rss_kb": 29712,
+        "minor_faults": 3016,
+        "major_faults": 0,
+        "voluntary_context_switches": 4502,
+        "involuntary_context_switches": 70
+      }
+,
+      {
+        "iteration": 10,
+        "wall_time": 2.498056651,
+        "real_time": 2.49,
+        "user_time": 0.02,
+        "sys_time": 0.00,
+        "max_rss_kb": 30488,
+        "minor_faults": 3074,
+        "major_faults": 0,
+        "voluntary_context_switches": 1284,
+        "involuntary_context_switches": 52
+      }
+
+    ]
+  },
+  "parallel_tests": {
+    "parallel_1": [
+      {
+        "iteration": 1,
+        "parallel_count": 1,
+        "total_time": 3.508391755,
+        "avg_time_per_container": 3.50839175500000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 2,
+        "parallel_count": 1,
+        "total_time": 4.407452236,
+        "avg_time_per_container": 4.40745223600000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 3,
+        "parallel_count": 1,
+        "total_time": 4.352320572,
+        "avg_time_per_container": 4.35232057200000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 4,
+        "parallel_count": 1,
+        "total_time": 6.125021079,
+        "avg_time_per_container": 6.12502107900000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 5,
+        "parallel_count": 1,
+        "total_time": 2.912929553,
+        "avg_time_per_container": 2.91292955300000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 6,
+        "parallel_count": 1,
+        "total_time": 2.748357098,
+        "avg_time_per_container": 2.74835709800000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 7,
+        "parallel_count": 1,
+        "total_time": 3.630846195,
+        "avg_time_per_container": 3.63084619500000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 8,
+        "parallel_count": 1,
+        "total_time": 3.598828557,
+        "avg_time_per_container": 3.59882855700000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 9,
+        "parallel_count": 1,
+        "total_time": 5.149891447,
+        "avg_time_per_container": 5.14989144700000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 10,
+        "parallel_count": 1,
+        "total_time": 2.720393218,
+        "avg_time_per_container": 2.72039321800000000000,
+        "failed_count": 0
+      }
+
+    ],
+    "parallel_2": [
+      {
+        "iteration": 1,
+        "parallel_count": 2,
+        "total_time": 5.384476979,
+        "avg_time_per_container": 2.69223848950000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 2,
+        "parallel_count": 2,
+        "total_time": 6.288679564,
+        "avg_time_per_container": 3.14433978200000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 3,
+        "parallel_count": 2,
+        "total_time": 6.330442378,
+        "avg_time_per_container": 3.16522118900000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 4,
+        "parallel_count": 2,
+        "total_time": 5.337297398,
+        "avg_time_per_container": 2.66864869900000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 5,
+        "parallel_count": 2,
+        "total_time": 5.924733494,
+        "avg_time_per_container": 2.96236674700000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 6,
+        "parallel_count": 2,
+        "total_time": 5.703024094,
+        "avg_time_per_container": 2.85151204700000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 7,
+        "parallel_count": 2,
+        "total_time": 6.672184903,
+        "avg_time_per_container": 3.33609245150000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 8,
+        "parallel_count": 2,
+        "total_time": 30.415309393,
+        "avg_time_per_container": 15.20765469650000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 9,
+        "parallel_count": 2,
+        "total_time": 6.614934759,
+        "avg_time_per_container": 3.30746737950000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 10,
+        "parallel_count": 2,
+        "total_time": 5.249697069,
+        "avg_time_per_container": 2.62484853450000000000,
+        "failed_count": 0
+      }
+
+    ],
+    "parallel_4": [
+      {
+        "iteration": 1,
+        "parallel_count": 4,
+        "total_time": 9.929104725,
+        "avg_time_per_container": 2.48227618125000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 2,
+        "parallel_count": 4,
+        "total_time": 14.493599095,
+        "avg_time_per_container": 3.62339977375000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 3,
+        "parallel_count": 4,
+        "total_time": 11.545983248,
+        "avg_time_per_container": 2.88649581200000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 4,
+        "parallel_count": 4,
+        "total_time": 33.338721813,
+        "avg_time_per_container": 8.33468045325000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 5,
+        "parallel_count": 4,
+        "total_time": 8.053986688,
+        "avg_time_per_container": 2.01349667200000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 6,
+        "parallel_count": 4,
+        "total_time": 14.521481191,
+        "avg_time_per_container": 3.63037029775000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 7,
+        "parallel_count": 4,
+        "total_time": 9.486192738,
+        "avg_time_per_container": 2.37154818450000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 8,
+        "parallel_count": 4,
+        "total_time": 14.945495539,
+        "avg_time_per_container": 3.73637388475000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 9,
+        "parallel_count": 4,
+        "total_time": 8.557687878,
+        "avg_time_per_container": 2.13942196950000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 10,
+        "parallel_count": 4,
+        "total_time": 9.100267892,
+        "avg_time_per_container": 2.27506697300000000000,
+        "failed_count": 0
+      }
+
+    ],
+    "parallel_8": [
+      {
+        "iteration": 1,
+        "parallel_count": 8,
+        "total_time": 40.290860230,
+        "avg_time_per_container": 5.03635752875000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 2,
+        "parallel_count": 8,
+        "total_time": 18.733452359,
+        "avg_time_per_container": 2.34168154487500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 3,
+        "parallel_count": 8,
+        "total_time": 20.636007993,
+        "avg_time_per_container": 2.57950099912500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 4,
+        "parallel_count": 8,
+        "total_time": 22.780150474,
+        "avg_time_per_container": 2.84751880925000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 5,
+        "parallel_count": 8,
+        "total_time": 23.106848401,
+        "avg_time_per_container": 2.88835605012500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 6,
+        "parallel_count": 8,
+        "total_time": 16.699634226,
+        "avg_time_per_container": 2.08745427825000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 7,
+        "parallel_count": 8,
+        "total_time": 19.176306136,
+        "avg_time_per_container": 2.39703826700000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 8,
+        "parallel_count": 8,
+        "total_time": 16.524291404,
+        "avg_time_per_container": 2.06553642550000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 9,
+        "parallel_count": 8,
+        "total_time": 27.536112086,
+        "avg_time_per_container": 3.44201401075000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 10,
+        "parallel_count": 8,
+        "total_time": 29.514798287,
+        "avg_time_per_container": 3.68934978587500000000,
+        "failed_count": 0
+      }
+
+    ],
+    "parallel_16": [
+      {
+        "iteration": 1,
+        "parallel_count": 16,
+        "total_time": 34.968331614,
+        "avg_time_per_container": 2.18552072587500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 2,
+        "parallel_count": 16,
+        "total_time": 35.806729676,
+        "avg_time_per_container": 2.23792060475000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 3,
+        "parallel_count": 16,
+        "total_time": 38.010861660,
+        "avg_time_per_container": 2.37567885375000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 4,
+        "parallel_count": 16,
+        "total_time": 39.734243670,
+        "avg_time_per_container": 2.48339022937500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 5,
+        "parallel_count": 16,
+        "total_time": 37.070009185,
+        "avg_time_per_container": 2.31687557406250000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 6,
+        "parallel_count": 16,
+        "total_time": 32.919958952,
+        "avg_time_per_container": 2.05749743450000000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 7,
+        "parallel_count": 16,
+        "total_time": 34.544597986,
+        "avg_time_per_container": 2.15903737412500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 8,
+        "parallel_count": 16,
+        "total_time": 33.745533866,
+        "avg_time_per_container": 2.10909586662500000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 9,
+        "parallel_count": 16,
+        "total_time": 39.484768915,
+        "avg_time_per_container": 2.46779805718750000000,
+        "failed_count": 0
+      }
+,
+      {
+        "iteration": 10,
+        "parallel_count": 16,
+        "total_time": 34.524325156,
+        "avg_time_per_container": 2.15777032225000000000,
+        "failed_count": 0
+      }
+
+    ]
+  }
+}
